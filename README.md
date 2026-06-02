@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Git vs GitHub
 Git = Local machine par version control tool.
 GitHub = Cloud me repository store karne ki service.
@@ -175,3 +176,7 @@ git clone
 git branch
 git checkout -b dev
 git merge
+=======
+# Git-practise
+Git &amp; Git hub practise
+>>>>>>> 02d24fb2ca92e3f62200c2e5b2a2694f64637cff
